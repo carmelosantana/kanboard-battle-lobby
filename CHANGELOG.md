@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 — 2026-12-20
+
+- Run the test and release workflows on PHP 8.4, 8.5 and 8.6.
+- No change to plugin behavior.
+
 ## 1.2.0 — 2026-11-25
 
 - Declares a conflict with Harbor so ModMenu can enforce using one theme at a time.
